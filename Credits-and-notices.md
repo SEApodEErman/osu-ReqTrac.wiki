@@ -2,7 +2,7 @@
 
 ## Credits
 
-- Vibe coded using [Google's Antigravity](https://antigravity.google/), [OpenAI's Codex](https://chatgpt.com/codex/), and [OpenCode Zen](https://opencode.ai/zen).
+- Vibe coded using [Google's Antigravity](https://antigravity.google/), [OpenAI's Codex](https://chatgpt.com/codex/), [Anthropic's Claude Code](https://claude.com/product/claude-code), and [OpenCode Zen](https://opencode.ai/zen).
 - osu! data: [osu! API](https://osu.ppy.sh/docs/index.html).
 - Interface icons: [lucide-react](https://lucide.dev/).
 - Built with Electron, React, Vite, Express, and SQLite.
